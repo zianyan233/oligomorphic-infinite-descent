@@ -1,0 +1,15 @@
+$ lean --version
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lake build
+✔ [2720/2722] Built BooleanMoments (2.7s)
+Build completed successfully (2722 jobs).
+$ lake env lean -DautoImplicit=false -DwarningAsError=true Audit.lean
+'BooleanMoments.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.clopens_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.cantor_infinite_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.freeCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanMoments.rational_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

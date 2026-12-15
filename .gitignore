@@ -1,0 +1,8 @@
+.codex-tasks/
+.DS_Store
+lean/.lake/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+verification/__pycache__/

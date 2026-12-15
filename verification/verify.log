@@ -1,0 +1,8 @@
+$ python3 verification/verify.py
+PASS: 21844 integer evaluation identities; 28 strict-layer witnesses
+PASS: 5632 merge identities; 5632 refinement checks
+PASS: 172 complete labelled prefix matchings
+PASS: all exact checks
+$ python3 verification/audit_build.py
+PASS: Lean build and 8 axiom reports; no proof escape hatches
+exit=0

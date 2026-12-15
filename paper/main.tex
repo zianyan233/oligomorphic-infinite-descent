@@ -1,0 +1,131 @@
+\documentclass[11pt]{article}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hmargin=1.1in,vmargin=0.95in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Clop}{\operatorname{Clop}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Lin}{\operatorname{Lin}}
+\newcommand{\K}{\mathbb F}
+\title{An infinite invariant filtration on the\\countable atomless Boolean algebra}
+\author{Lane 38 research artifact}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Yang, Boja\'nczyk and Klin asked whether every oligomorphic structure has
+the finite length property over characteristic-zero fields. We answer no:
+the free module on the countable atomless Boolean algebra already has an
+infinite strict descending chain of invariant subspaces. The construction
+works over every field and separates successive layers by evaluations at
+finite sets of points of Cantor space.
+\end{abstract}
+
+\section{The action and the counterexample}
+Write $X=\{0,1\}^{\mathbb N}$ and $B=\Clop(X)$, with its Boolean
+operations. This is the countable atomless Boolean algebra: each clopen set
+is a finite union of prefix cylinders by compactness, and every nonempty
+cylinder splits into two nonempty cylinders. We use the relational
+structure $(B,\subseteq)$, as permitted by the source's Definition~2.1.
+Its order automorphisms are precisely its Boolean automorphisms: the
+order determines the lattice operations, its bounds, and complements.
+Write $G$ for this group.
+For two $r$-tuples of clopen sets, consider the $2^r$ labelled Boolean
+cells obtained by specifying membership or nonmembership in every
+coordinate. If the tuples have the same pattern of nonempty cells, they
+lie in the same orbit. Indeed, for each corresponding pair of nonempty
+cells, write each cell as a finite disjoint union of prefix cylinders.
+Splitting one cylinder increases the number by one, so the two
+decompositions can be made to have the same number. Match the resulting
+cylinders and replace the prefix while leaving the infinite tail unchanged.
+The maps on the finitely many clopen pieces assemble into a homeomorphism
+of $X$ carrying one tuple to the other. A homeomorphism induces a Boolean
+automorphism by image. Thus there are only finitely many orbits of
+$r$-tuples, for each $r$; in particular $B$ is an orbit-finite $G$-set.
+
+\begin{theorem}
+For every field $\K$, the free permutation module $\Lin_{\K} B$
+contains invariant subspaces
+\[
+ W_1\supsetneq W_2\supsetneq W_3\supsetneq\cdots .
+\]
+Consequently $B$ disproves the characteristic-zero finite-length
+assertion asked in \cite[\S9]{source}, under their Definition~4.5.
+\end{theorem}
+
+\begin{proof}
+Write $e_A$ for the basis element indexed by the clopen set $A$. Equip this
+space with the auxiliary multiplication $e_Ae_C=e_{A\cup C}$; its unit is
+$1=e_\varnothing$. Put $d(A)=e_A-1$. Let $W_n$ be the linear span of
+\[
+ d(A_1)\cdots d(A_n),
+ \qquad A_1,\ldots,A_n\in B\text{ pairwise disjoint}.
+\]
+Boolean automorphisms preserve disjointness, unions and the empty set.
+They therefore preserve $W_n$. For disjoint $A,C$, the identity
+\[
+ d(A)d(C)=d(A\cup C)-d(A)-d(C)
+\]
+shows $W_{n+1}\subseteq W_n$ by merging the first two factors of any
+generator; $A\cup C$ is disjoint from all the other factors' sets.
+
+For a finite $E\subseteq X$, define a linear functional
+$\lambda_E(e_A)=1$ when $A\cap E=\varnothing$, and $0$ otherwise. It is
+multiplicative, since a union avoids $E$ exactly when both its members do.
+Consequently $\lambda_E(d(A))$ is $-1$ if $A$ hits $E$ and zero otherwise.
+If $|E|=n$, then $E$ cannot hit $n+1$ pairwise disjoint sets, so
+$\lambda_E(W_{n+1})=0$. Choose $n$ pairwise disjoint nonempty clopens
+$A_1,\ldots,A_n$ and one point in each, forming $E$.
+Then $d(A_1)\cdots d(A_n)\in W_n$ has evaluation $(-1)^n\ne0$, proving
+the strict inclusion. Such clopens exist for all $n$, for example the
+cylinders $[1],[01],\ldots,[0^{n-1}1]$.
+\end{proof}
+
+\section{A dual description and a finite certificate}
+For clarity, the functionals above do not just separate individual layers:
+\[
+ W_n=\bigcap_{\substack{E\subseteq X\text{ finite}\\|E|<n}}\ker\lambda_E .
+\]
+To see the reverse inclusion, take a vector $v$ and a finite Boolean
+subalgebra containing the sets in its support, with clopen atoms
+$C_1,\ldots,C_t$. For $S\subseteq\{1,\ldots,t\}$ put
+$u_S=\prod_{j\in S}d(C_j)$. These vectors form a basis of the free module
+on the finite subalgebra: their expansion in the $e_{\cup_{j\in T}C_j}$
+basis is triangular under inclusion with diagonal entries $1$.
+Write $v=\sum_S b_Su_S$. For $T$ of size less than $n$, take $E_T$ to
+consist of one point in each $C_i$ for $i\in T$. Then
+$\lambda_{E_T}(v)=\sum_{S\subseteq T}(-1)^{|S|}b_S$. If all these values
+are zero, induction on $|T|$ gives $b_T=0$ for every $|T|<n$.
+All remaining $u_S$ lie in $W_n$ by the nested inclusions just proved.
+The forward inclusion follows directly from the disjointness test.
+This argument includes $E=\varnothing$ and holds in every characteristic.
+
+The supporting Lean file checks the descending-chain construction on
+Cantor clopens, including the action of all order automorphisms of the
+Boolean algebra, the separating evaluations for every index, and
+countability. The orbit argument is given above. The separate exact
+replay checks integer incidence certificates, including their behavior
+when a finite partition is refined. Neither a finite calculation nor a
+bounded search is needed in the mathematical proof.
+
+\paragraph{Scope.}
+Infinite descent violates finite length, not the ascending chain
+condition by itself. This also does not answer the separate question
+about homogeneous structures in a finite relational vocabulary.
+The inclusion structure is not homogeneous: an incomparable pair of
+disjoint nonempty clopens and an incomparable pair of overlapping clopens
+induce isomorphic two-point suborders, but no order automorphism can map
+one pair to the other. Taking $\K=\mathbb Q$ suffices for the published question.
+
+\begin{thebibliography}{9}
+\bibitem{source} Jingjie Yang, Miko\l aj Boja\'nczyk, and Bartek Klin.
+\newblock The Finite Length Property of the Rado Graph and Friends.
+\newblock In \emph{41st Annual ACM/IEEE Symposium on Logic in Computer
+Science (LICS 2026)}, LIPIcs 380, article 82, pp. 82:1--82:27, 2026.
+\newblock \href{https://doi.org/10.4230/LIPIcs.LICS.2026.82}{DOI:
+10.4230/LIPIcs.LICS.2026.82}.
+\end{thebibliography}
+\end{document}
