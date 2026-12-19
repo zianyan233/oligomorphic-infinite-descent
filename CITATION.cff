@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this research artifact, cite it and the original LICS question."
 title: "An infinite invariant filtration on the countable atomless Boolean algebra"
 type: software
+doi: 10.5281/zenodo.25405246
 authors:
   - given-names: Yuanhongde
     family-names: Wang
