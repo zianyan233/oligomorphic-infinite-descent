@@ -1,4 +1,4 @@
-# Lane 38 — Finite length over fields of characteristic zero
+# Finite length over fields of characteristic zero
 
 **Version of record.** Jingjie Yang, Mikołaj Bojańczyk, and Bartek Klin,
 *The Finite Length Property of the Rado Graph and Friends*, 41st Annual

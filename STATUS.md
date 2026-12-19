@@ -21,4 +21,4 @@ question.
 - [verification/verify.log](verification/verify.log): exact integer
   replay and independent build-log validation, exit 0.
 
-Local research result only; no remote repository, push, or email.
+This repository contains the complete paper argument and the scoped Lean 4.36.0 audit described above. The audit does not formalize the oligomorphy argument.

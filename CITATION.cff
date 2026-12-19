@@ -3,7 +3,9 @@ message: "If you use this research artifact, cite it and the original LICS quest
 title: "An infinite invariant filtration on the countable atomless Boolean algebra"
 type: software
 authors:
-  - name: "Lane 38 research artifact"
+  - given-names: Yuanhongde
+    family-names: Wang
+    orcid: "https://orcid.org/0009-0002-0915-1481"
 version: 1.0.0
 date-released: 2026-12-15
 license: MIT
