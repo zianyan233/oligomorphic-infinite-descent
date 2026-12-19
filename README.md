@@ -14,6 +14,10 @@ any field. It does not resolve the separate ascending-chain question.
 - [Lean source](lean/BooleanMoments.lean) and [build and axiom audit](lean/build.log)
 - [Independent integer verification](verification/verify.py) and [replay log](verification/verify.log)
 
+## Lean 4.33.1 full counterexample
+
+The [source-complete rational counterexample](lean/native433/BooleanQ3SourceComplete.lean) additionally verifies oligomorphy of the concrete inclusion structure and the final invariant strict chain under its full automorphism group. The [native compiler and axiom audit](lean/native433/axiom-audit.log) records 33 declarations, including the full endpoint, with only standard axioms. Recheck with `LEAN_BIN="$(command -v lean)" ./lean/native433/verify.sh` using official Lean 4.33.1. This annex is independent of the existing Lean 4.36.0 Mathlib files. It is a native check, not a platform acceptance claim.
+
 ## Reproduce
 
 ```sh

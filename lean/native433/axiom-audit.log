@@ -1,0 +1,46 @@
+Source-complete formal annex — LICS 2026 §9, third question
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source: BooleanQ3SourceComplete.lean; UTF-8 bytes: 85021; SHA256: 26215899fb4de18e43c5020960dec771886df87daecc5e1b52c683ffd38975ce
+Lean exits with status 0. Source sets warningAsError=true. Warnings: 0. Errors: 0.
+Execution: Lean --stdin --memory=1800 --threads=1; standard-core Init imports only.
+The following is the complete axiom-probe stdout, unedited:
+
+'LICSBooleanQ3.Light.Formal.value_rename' depends on axioms: [propext]
+'LICSBooleanQ3.Light.alt_ignore' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.alt_allTrue_nonzero' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.fin_inj_le' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.Cube.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cube_all_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Formal.eval_toLinExpr' depends on axioms: [propext]
+'LICSBooleanQ3.Light.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cut_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cut_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cut_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cut_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.cut_strict_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.explicitCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.every_clopen_has_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.atomless_split' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.dyadic_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.natCast_injective' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.evalList_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.coefficient_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.coefficient_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.to_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.from_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.qcut_automorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.NativeRat.rational_dyadic_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.tuple_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.oligomorphic_by_finite_codes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.proper_one_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.enumerateAlgebra_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.InclAuto.asBool' depends on axioms: [propext, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.oligomorphic_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.qcut_inclusion_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LICSBooleanQ3.Light.Cantor.Recovery.section9_question3_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
