@@ -1,0 +1,23 @@
+{
+  "title": "An infinite invariant filtration on the countable atomless Boolean algebra",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-19",
+  "description": "<p>A negative answer to the third question in §9 of Yang–Bojańczyk–Klin (LICS 2026): the free permutation module on the countable atomless Boolean algebra admits an infinite strict chain of invariant subspaces. The construction works over any field. The included Lean 4.36.0 audit certifies countability and the invariant descent on the Cantor clopen algebra; oligomorphy is proved in the manuscript. It does not settle the separate ascending-chain or finite-relational-homogeneity questions.</p><p>AI assistance was used in developing, drafting, formalizing, and internally reviewing the independent preprint.</p>",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.1",
+  "related_identifiers": [
+    {
+      "identifier": "10.4230/LIPIcs.LICS.2026.82",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

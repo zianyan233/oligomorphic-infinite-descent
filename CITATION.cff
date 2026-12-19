@@ -6,8 +6,8 @@ authors:
   - given-names: Yuanhongde
     family-names: Wang
     orcid: "https://orcid.org/0009-0002-0915-1481"
-version: 1.0.0
-date-released: 2026-12-15
+version: 1.0.1
+date-released: 2026-12-19
 license: MIT
 references:
   - type: conference-paper

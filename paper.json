@@ -1,0 +1,19 @@
+{
+  "title": "An infinite invariant filtration on the countable atomless Boolean algebra",
+  "status": "preprint",
+  "date": "2026-12-19",
+  "version": "1.0.1",
+  "authors": [
+    "Yuanhongde Wang"
+  ],
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "license": "MIT",
+  "verification": "Lean 4.36.0 checks countability and the strict invariant chain on the Cantor clopen algebra. Oligomorphy is proved in the manuscript. Python independently checks finite incidence identities.",
+  "problemSources": [
+    {
+      "label": "LICS 2026 · Yang, Bojańczyk and Klin, §9, third question (p. 82:25)",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25"
+    }
+  ]
+}
